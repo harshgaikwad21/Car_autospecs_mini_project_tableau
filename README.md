@@ -97,13 +97,13 @@ The dashboard suite is divided into **three analytical views**, each addressing 
 
 ## 📷 Dashboard Previews
 
-### Market Overview
+# Market Overview
 <img width="1631" height="753" alt="Screenshot 2026-01-22 134103" src="https://github.com/user-attachments/assets/e925c9a7-baf7-4d52-aff0-0b368479458c" />
 
-### Pricing & Trends
+# Pricing & Trends
 <img width="1632" height="779" alt="Screenshot 2026-01-22 134140" src="https://github.com/user-attachments/assets/572c4d09-e8f5-4f4a-95fe-41b747ffe2d9" />
 
-### Performance Analysis
+# Performance Analysis
 <img width="1634" height="769" alt="Screenshot 2026-01-22 134125" src="https://github.com/user-attachments/assets/a3a23b29-82a8-41eb-bd98-df462d7b771a" />
 
 
